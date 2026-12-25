@@ -1,0 +1,11 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.035s
+
+OK
+Verified seed 0
+Verified seed 1
+Verified seed 2
+Verified seed 3
+Verified seed 4
+PASS: 80 observations, 10 networks, 200000 updates
